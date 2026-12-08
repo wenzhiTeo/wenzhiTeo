@@ -1,5 +1,3 @@
-# Hi, I'm Teo Wen Zhi (`wenzhiTeo`)
-
 Software Engineer building **local-first developer tools**, **AI agent workflows**, and **full-stack applications**.
 
 ---
