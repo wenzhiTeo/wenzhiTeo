@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Teo Wen Zhi (`wenzhiTeo`)
 
-<!--
-**wenzhiTeo/wenzhiTeo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer building **local-first developer tools**, **AI agent workflows**, and **full-stack applications**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**Landlord**](https://github.com/wenzhiTeo/Landlord) | Lightweight, 100% local macOS menu bar utility for inspecting, restarting, launching, and stopping local dev servers & Docker/OrbStack containers with zero third-party dependencies. | Swift · SwiftUI · macOS |
+| [**gongfeng-ide-antigravity-bridge**](https://github.com/wenzhiTeo/gongfeng-ide-antigravity-bridge) | VSIX patcher & Remote-SSH bridge routing Tencent Gongfeng IDE cloud workspaces into Antigravity, Cursor, or Windsurf while preserving OAuth login in VS Code. | Python · VSIX · Remote-SSH |
+| [**gemini-omni-bot**](https://github.com/wenzhiTeo/gemini-omni-bot) | Multi-platform AI assistant for Discord & WhatsApp powered by Google Gemini — with per-channel personas, multimodal image/PDF analysis, cron reminders, and a zero-dependency web admin panel. | Node.js · Gemini API · SQLite |
+| [**dev-pocket-tools**](https://github.com/wenzhiTeo/dev-pocket-tools) ([Live Demo](https://wenzhi-tools.expo.app)) | Cross-platform developer utility & Kana learning suite (cURL builder, JSON formatter & tree viewer, 50-on flashcards) for Web, iOS, and Android. | Expo · React Native · TypeScript |
+| [**openai-retry-proxy**](https://github.com/wenzhiTeo/openai-retry-proxy) | Zero-dependency local HTTP/SSE proxy for OpenAI-compatible APIs with automatic exponential-backoff retry on HTTP 429 rate limits. | Node.js · HTTP/SSE |
+
+---
+
+## Knowledge Base
+
+- [**engineering-notes**](https://github.com/wenzhiTeo/engineering-notes) — Curated engineering notes and troubleshooting playbooks covering Python, Django, PostgreSQL, Docker, Elasticsearch, Git, WSL2, and modern web tooling.
+
+---
+
+## Tech Stack
+
+- **Languages:** TypeScript, JavaScript, Python, Swift, SQL
+- **Frontend & Mobile:** React, React Native, Expo, Next.js, SwiftUI
+- **Backend & Data:** Node.js, Express, Django, PostgreSQL, SQLite, Elasticsearch, GraphQL
+- **Tooling & Infra:** Docker, OrbStack, Remote-SSH, GitHub Actions, PM2, macOS Developer Utilities
