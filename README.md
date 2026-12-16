@@ -1,9 +1,9 @@
 <div align="center">
 
-### Software Engineer · Local-first Developer Tools · AI Agent Workflows · Full-stack Apps
+### Software Engineer · Local-first Developer Tools · AI Agent Workflows · Full-stack Apps · 3D Game Assets
 
 I build small, focused tools that remove friction from everyday development,<br>
-from macOS utilities and IDE integrations to multi-platform AI assistants.
+from macOS utilities and IDE integrations to multi-platform AI assistants and game-ready 3D assets.
 
 </div>
 
@@ -40,6 +40,18 @@ from macOS utilities and IDE integrations to multi-platform AI assistants.
 | :--- | :--- | :--- |
 | [**dev-pocket-tools**](https://github.com/wenzhiTeo/dev-pocket-tools) · [Live demo](https://wenzhi-tools.expo.app) | Developer utilities and a Japanese kana trainer for Web, iOS and Android: cURL builder, JSON formatter and tree viewer, gojūon flashcards. | Expo · React Native · TypeScript |
 
+### 3D & Game Assets
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**jelly-slime-3d-kit**](https://github.com/wenzhiTeo/jelly-slime-3d-kit) · [3D showroom](https://wenzhiteo.github.io/jelly-slime-3d-kit/) | CC0 low-poly translucent jelly slime pack: 9 character classes built from one shared body plus 7 modular accessories, with eye-expression blend shapes. Ships as GLB, FBX and Blender sources for Unity, Godot, Unreal and Three.js, with an interactive 360° web showroom. | Blender · Three.js · GLB/FBX |
+
+<p align="center">
+  <a href="https://wenzhiteo.github.io/jelly-slime-3d-kit/">
+    <img src="https://raw.githubusercontent.com/wenzhiTeo/jelly-slime-3d-kit/main/previews/preview_all_9_3d_lineup.png" alt="All 9 Jelly Slime classes lined up" width="720">
+  </a>
+</p>
+
 ---
 
 ## 📚 Knowledge Base
@@ -63,6 +75,7 @@ from macOS utilities and IDE integrations to multi-platform AI assistants.
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 **Backend & Data**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -80,3 +93,8 @@ from macOS utilities and IDE integrations to multi-platform AI assistants.
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
 ![Remote-SSH](https://img.shields.io/badge/Remote--SSH-007ACC?style=flat-square)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+
+**3D**<br>
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![glTF](https://img.shields.io/badge/glTF%20%2F%20GLB-87C540?style=flat-square)
+![FBX](https://img.shields.io/badge/FBX-555555?style=flat-square)
