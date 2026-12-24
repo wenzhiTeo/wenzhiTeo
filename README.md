@@ -32,7 +32,7 @@ Outside work I build small, local-first tools that remove friction from everyday
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | [**Landlord**](https://github.com/wenzhiTeo/Landlord) · [Download](https://github.com/wenzhiTeo/Landlord/releases/latest) | macOS menu bar app that shows which project owns each port, and launches, restarts and stops local dev servers. Docker/OrbStack ports are grouped separately. 100% local, no third-party dependencies. | Swift · SwiftUI |
-| [**skill-switchboard**](https://github.com/wenzhiTeo/skill-switchboard) | Keep one copy of each AI agent skill and switch it on per agent (Claude Code, CodeBuddy, Antigravity), per repo and per git worktree, via symlinks. Local web UI + CLI. | Python (stdlib) |
+| [**skill-switchboard**](https://github.com/wenzhiTeo/skill-switchboard) | Keep one copy of each AI agent skill and switch it on per agent (Claude Code, CodeBuddy, Antigravity), per repo and per git worktree, via symlinks. Local web UI + CLI; runs with one `uvx` command. | Python (stdlib) |
 | [**claude-open-in-ide**](https://github.com/wenzhiTeo/claude-open-in-ide) | Claude Code mod with right-click actions and an `/open-in-ide` command that jumps to a project or `file:line` in VS Code, Cursor, Windsurf, Zed, JetBrains, CodeBuddy or Trae. | TypeScript |
 | [**gongfeng-ide-antigravity-bridge**](https://github.com/wenzhiTeo/gongfeng-ide-antigravity-bridge) | Lets you choose which editor (VS Code, Antigravity, Cursor, Windsurf) opens a Gongfeng IDE cloud workspace. | Python · Remote-SSH |
 
@@ -40,7 +40,8 @@ Outside work I build small, local-first tools that remove friction from everyday
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**model-gateway**](https://github.com/wenzhiTeo/model-gateway) | Zero-dependency local HTTP/SSE proxy for OpenAI-compatible APIs that retries HTTP 429 rate limits with jittered exponential backoff, capped by `max_retry_ms`; other errors pass straight through. | Node.js |
+| [**skills**](https://github.com/wenzhiTeo/skills) | 11 agent skills for backend work: data checks before coding, test cases → Postman/Newman reports, API docs, read-only SQL with a BigQuery cost guard, and trace and alert diagnosis. Installs as a Claude Code plugin. | Python · Node.js · Bash |
+| [**model-gateway**](https://github.com/wenzhiTeo/model-gateway) | Zero-dependency local gateway that plugs your own OpenAI-compatible models into clients such as CodeBuddy and, experimentally, Antigravity. Absorbs upstream HTTP 429 rate limits by honoring `Retry-After` or backing off, then streams the final response. | Node.js |
 | [**omni-ai-bot**](https://github.com/wenzhiTeo/omni-ai-bot) | AI assistant for Discord and WhatsApp with pluggable LLM backends (Gemini today), per-channel personas, image/PDF understanding, utility bill splitting, one-off and recurring reminders, and a built-in web admin panel. | Node.js · SQLite |
 
 ### Apps & Libraries
